@@ -5,6 +5,7 @@
 3. Upload exisiting gini index files into the repository.
 
 Nazih-Response to above statements 
+
 1. I can pull and push files only for new projects, I have not been able to do so for current projects. 
 2. I am trying to upload my current Mosiac file but I cannot commit the file. The error states 
 
