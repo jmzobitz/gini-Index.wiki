@@ -19,8 +19,10 @@ I tried making a new repository for Mosiac but I couldn't use the pull command o
 
 3. I uploaded the code for our function but it was not through pushing it onto Git, it was only a copy and paste of the code.  
 
-John - here some suggestions
+John - here are some suggestions:
+
 1. I would keep your work organized to one project (gini-Index) rather than creating new projects.
+
 2. Here is a website that might help: 
 http://stackoverflow.com/questions/9282632/git-index-lock-file-exists-when-i-try-to-commit-but-cannot-delete-the-file
 (Typically for error messages I just google it and try to see if it has been answered before.
